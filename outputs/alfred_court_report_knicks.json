@@ -1,0 +1,175 @@
+{
+  "team": "New York Knicks",
+  "season": "2025-26",
+  "games_analyzed": 40,
+  "graph_stats": {
+    "nodes": 19,
+    "edges": 241,
+    "modularity": 0.0966,
+    "n_communities": 3
+  },
+  "key_players": {
+    "highest_pagerank": {
+      "player": "J. Brunson",
+      "pagerank": 0.1288,
+      "interpretation": "Most influential node \u2014 passes to this player generate the most downstream scoring"
+    },
+    "highest_betweenness": {
+      "player": "K. McCullar Jr.",
+      "betweenness": 0.339,
+      "interpretation": "Connective tissue \u2014 removing this player most disrupts ball movement"
+    }
+  },
+  "top_duos": [
+    {
+      "player_a": "K. Towns",
+      "player_b": "M. Bridges",
+      "interactions": 192
+    },
+    {
+      "player_a": "K. Towns",
+      "player_b": "O. Anunoby",
+      "interactions": 170
+    },
+    {
+      "player_a": "J. Brunson",
+      "player_b": "K. Towns",
+      "interactions": 156
+    },
+    {
+      "player_a": "J. Hart",
+      "player_b": "K. Towns",
+      "interactions": 141
+    },
+    {
+      "player_a": "J. Brunson",
+      "player_b": "J. Hart",
+      "interactions": 111
+    }
+  ],
+  "communities": {
+    "0": [
+      "J. Clarkson",
+      "M. McBride",
+      "M. Diawara",
+      "T. Kolek",
+      "G. Yabusele",
+      "A. Hukporti",
+      "J. Alvarado",
+      "K. McCullar Jr.",
+      "J. Sochan",
+      "P. Dadiet",
+      "T. Jemison III",
+      "D. Jones"
+    ],
+    "2": [
+      "K. Towns",
+      "M. Bridges",
+      "O. Anunoby",
+      "J. Hart"
+    ],
+    "1": [
+      "J. Brunson",
+      "L. Shamet",
+      "M. Robinson"
+    ]
+  },
+  "full_metrics": [
+    {
+      "player": "J. Brunson",
+      "degree": 1.7222,
+      "betweenness": 0.0062,
+      "pagerank": 0.1288,
+      "clustering": 0.0996,
+      "total_weight": 741.0
+    },
+    {
+      "player": "K. Towns",
+      "degree": 1.4444,
+      "betweenness": 0.0,
+      "pagerank": 0.1203,
+      "clustering": 0.1728,
+      "total_weight": 922.0
+    },
+    {
+      "player": "M. Bridges",
+      "degree": 1.7222,
+      "betweenness": 0.0,
+      "pagerank": 0.1084,
+      "clustering": 0.1264,
+      "total_weight": 760.0
+    },
+    {
+      "player": "O. Anunoby",
+      "degree": 1.6667,
+      "betweenness": 0.0,
+      "pagerank": 0.1057,
+      "clustering": 0.1421,
+      "total_weight": 703.0
+    },
+    {
+      "player": "J. Hart",
+      "degree": 1.6111,
+      "betweenness": 0.0752,
+      "pagerank": 0.0731,
+      "clustering": 0.1289,
+      "total_weight": 641.0
+    },
+    {
+      "player": "J. Clarkson",
+      "degree": 1.5556,
+      "betweenness": 0.0,
+      "pagerank": 0.071,
+      "clustering": 0.1286,
+      "total_weight": 375.0
+    },
+    {
+      "player": "L. Shamet",
+      "degree": 1.6111,
+      "betweenness": 0.065,
+      "pagerank": 0.0546,
+      "clustering": 0.072,
+      "total_weight": 301.0
+    },
+    {
+      "player": "M. McBride",
+      "degree": 1.6111,
+      "betweenness": 0.0418,
+      "pagerank": 0.0526,
+      "clustering": 0.0892,
+      "total_weight": 315.0
+    },
+    {
+      "player": "M. Diawara",
+      "degree": 1.8333,
+      "betweenness": 0.0452,
+      "pagerank": 0.0481,
+      "clustering": 0.0492,
+      "total_weight": 195.0
+    },
+    {
+      "player": "T. Kolek",
+      "degree": 1.5,
+      "betweenness": 0.0078,
+      "pagerank": 0.0415,
+      "clustering": 0.0664,
+      "total_weight": 215.0
+    },
+    {
+      "player": "M. Robinson",
+      "degree": 1.3333,
+      "betweenness": 0.0199,
+      "pagerank": 0.0366,
+      "clustering": 0.1849,
+      "total_weight": 432.0
+    },
+    {
+      "player": "G. Yabusele",
+      "degree": 1.6111,
+      "betweenness": 0.132,
+      "pagerank": 0.0287,
+      "clustering": 0.0446,
+      "total_weight": 152.0
+    }
+  ]
+}
